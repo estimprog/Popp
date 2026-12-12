@@ -9,7 +9,7 @@ Hecho con HTML5, CSS3 y JavaScript moderno (ES Modules), **sin dependencias exte
 
 ## 🌐 Demo
 
-**Juega ahora: [https://estimprog-del.github.io/Popp/](https://estimprog-del.github.io/Popp/)**
+**Juega ahora: [https://estimprog.github.io/Popp/](https://estimprog.github.io/Popp/)**
 
 ---
 
@@ -237,7 +237,7 @@ El juego **nunca** muestra publicidad durante el gameplay. Los contenedores est�
 
 `js/visits.js` usa la API de Abacus (`https://abacus.jasoncameron.dev`) para mostrar el número de visitas en la pantalla de inicio:
 
-- Namespace `estimprog-del.github.io` y clave `popp-visits` (constantes al principio del módulo).
+- Namespace `estimprog-del.github.io` (se conserva para no perder el histórico) y clave `popp-visits` (constantes al principio del módulo).
 - Una visita se suma como máximo **una vez por sesión de pestaña** (marca en `sessionStorage`).
 - En `localhost` y hosts similares solo se consulta el total (`/get`), nunca se suma, para no ensuciar el contador real.
 - Si la red, el servicio o la respuesta fallan, el contador permanece oculto: el juego no se ve afectado y sigue funcionando offline.
@@ -291,7 +291,7 @@ La app es jugable y estable, pero hay funcionalidades empezadas que aún no est�
 
 Desarrollado con cariño por **estimprog**.
 
-- Web: [estimprog-del.github.io/web-personal](https://estimprog-del.github.io/web-personal/)
+- Web: [estimprog.github.io/web-personal](https://estimprog.github.io/web-personal/)
 - Contacto: [estimprog@gmail.com](mailto:estimprog@gmail.com)
 
 Gráficos, fondos, iconos y audio generados por código. Sin assets externos.

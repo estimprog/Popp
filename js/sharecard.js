@@ -212,7 +212,7 @@ export async function createScoreCard({
   // Pie
   g.fillStyle = 'rgba(255,255,255,.62)';
   g.font = `700 28px ${fontMono}`;
-  g.fillText('estimprog-del.github.io/Popp', w / 2, 1200);
+  g.fillText('estimprog.github.io/Popp', w / 2, 1200);
 
   g.fillStyle = 'rgba(255,255,255,.4)';
   g.font = `500 22px ${fontUI}`;

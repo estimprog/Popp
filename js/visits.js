@@ -11,7 +11,7 @@ const ABACUS_BASE = 'https://abacus.jasoncameron.dev';
 // Namespace y clave del contador. El namespace identifica el sitio
 // (se recomienda el dominio) y la clave, este juego en concreto.
 // Cámbialos si publicas Popp! en otro dominio o quieres otro contador.
-export const COUNTER_NAMESPACE = 'estimprog-del.github.io';
+export const COUNTER_NAMESPACE = 'estimprog-del.github.io'; // namespace antiguo: conserva el histórico
 export const COUNTER_KEY = 'popp-visits';
 
 // Marca de sesión para no contar dos veces la misma visita al recargar.

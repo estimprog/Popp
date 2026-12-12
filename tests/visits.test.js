@@ -40,7 +40,7 @@ function makeFetch(response = { value: 41 }) {
 }
 
 const baseOptions = (fetchFn) => ({
-  hostname: 'estimprog-del.github.io',
+  hostname: 'estimprog.github.io',
   protocol: 'https:',
   storage: makeStorage(),
   fetchFn,
@@ -53,7 +53,7 @@ test('detecta hosts locales donde no se deben sumar visitas', () => {
   assert.equal(isLocalHost('127.0.0.1'), true);
   assert.equal(isLocalHost('::1'), true);
   assert.equal(isLocalHost('popp.local'), true);
-  assert.equal(isLocalHost('estimprog-del.github.io'), false);
+  assert.equal(isLocalHost('estimprog.github.io'), false);
 });
 
 test('parsea respuestas válidas de Abacus y descarta las inválidas', () => {
